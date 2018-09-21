@@ -1,11 +1,5 @@
 
-                         #  CS 5590 PYTHON AND DEEP LEARNING PROGRAMMING
-                                   ##  LAB ASSIGNMENT – 1
-
-                                                                  ### DILEEP KUMAR DURGAM 
-                                                                                                                         
-                                                                  ### SIREESHA PANDALA   
-
+                        # CS 5590 PYTHON AND DEEP LEARNING PROGRAMMING
   ### INTRODUCTION:
 	* Python is an object oriented high-level programming language.  It uses English keywords and is designed to be highly readable. Python features include:
 	1. Easy-to-read
