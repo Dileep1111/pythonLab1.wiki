@@ -31,10 +31,12 @@
 The following are the cases which are given in the lab assignment and the screenshots of code and output are shown below.
  
 1)	To search in a string and find the first non- repeated character 
- 
-[Case 1](https://github.com/Dileep1111/pythonLab1/blob/master/Source/Screenshots/py1_code.png)
 
-[Case 1 ot](https://github.com/Dileep1111/pythonLab1/blob/master/Source/Screenshots/py1_output.png)
+
+![Case 1](https://github.com/Dileep1111/pythonLab1/blob/master/Source/Screenshots/py1_code.png)
+
+
+ 
 
 2)	To write a code such that we remove everything from File 1 which is in File 2.
 
